@@ -9,17 +9,15 @@ A curated list of applications, utilities, browser extensions, and scripts insta
 ## 🛠️ Utilities & System Enhancements
 | App | Description |
 | :--- | :--- |
+| **[Ninite Installer]([https://github.com/3rvx/3RVX](https://ninite.com/))** | Install and Update All Your Programs at Once |
 | **[3RVX](https://github.com/3rvx/3RVX)** | Advanced volume control with on-screen display |
 | **[7-Zip](https://www.7-zip.org/)** | File archiver with high compression ratio |
 | **[Ditto Clipboard Manager](https://ditto-cp.sourceforge.io/)** | Clipboard manager for multiple items |
-| **[DNS Changer](https://github.com/DNSChanger/dnschanger-desktop)** | Quick utility to switch network DNS servers |
 | **[Duplicate Cleaner Pro](https://www.digitalvolcano.co.uk/duplicatecleaner.html)** | Tool to find and remove duplicate files |
 | **[Everything](https://www.voidtools.com/)** | Ultra-fast file & folder search |
 | **[FanControl](https://getfancontrol.com/)** | Advanced hardware fan curve controller |
-| **[Hitomi Downloader](https://github.com/aghorler/Hitomi-Downloader)** | Desktop utility to download images/videos/music/text from various websites, including manga, galleries, and more |
 | **[iNFekt NFO Viewer](https://infekt.sourceforge.net/)** | Clean and lightweight NFO/text file viewer |
 | **[Last.fm Scrobbler](https://www.last.fm/about/trackers)** | Automatic music listening tracker |
-| **[Logitech G HUB](https://www.logitechg.com/en-us/innovation/g-hub.html)** | Device configuration software for Logitech hardware |
 | **[MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards)** | GPU monitoring, overclocking & video capture |
 | **[Notepad++](https://notepad-plus-plus.org/)** | Free source code editor with syntax highlighting |
 | **[OneCommander](https://onecommander.com/)** | Modern file manager with tabs, dual-pane browsing, columns navigation, and built-in preview |
