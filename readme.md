@@ -9,7 +9,7 @@ A curated list of applications, utilities, browser extensions, and scripts insta
 ## 🛠️ Utilities & System Enhancements
 | App | Description |
 | :--- | :--- |
-| **[Ninite Installer](https://github.com/3rvx/3RVX](https://ninite.com/)** | Install and Update All Your Programs at Once |
+| **[Ninite Installer](https://ninite.com/)** | Install and Update All Your Programs at Once |
 | **[3RVX](https://github.com/3rvx/3RVX)** | Advanced volume control with on-screen display |
 | **[7-Zip](https://www.7-zip.org/)** | File archiver with high compression ratio |
 | **[Ditto Clipboard Manager](https://ditto-cp.sourceforge.io/)** | Clipboard manager for multiple items |
